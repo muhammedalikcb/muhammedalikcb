@@ -12,8 +12,8 @@ jobs:
   card:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: muhammedalikcb/gh-achievements@v0.2.0
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: muhammedalikcb/gh-achievements@e0da2ab706be149ad069848efece9826bf377b2a # v0.2.0
         with:
           output: achievements.svg
       - name: Commit if changed
